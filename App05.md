@@ -7,7 +7,7 @@ This is the first BlueJ application that will offer a user interface so that the
 This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
-![](file:///C:/Users/rusik/Documents/VPProjects/App05%20Classes.jpg)
+
 
 ![])
 ## Requirements
@@ -45,7 +45,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](C:\Users\rusik\Documents\VPProjects)   
+![UML: Class Diagram] file:///C:/Users/rusik/Documents/VPProjects/App05%20Classes.jpg
 ## Testing
 
 ### Black Box Testing (10 marks)
