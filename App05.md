@@ -9,6 +9,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/a![](App05 Classes.jpg)ppo5-classes.jpg)
+file:///C:/Users/rusik/Documents/VPProjects/App05%20Classes.jpg
 
 ![])
 ## Requirements
