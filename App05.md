@@ -44,6 +44,7 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
 *The student must replace this UML diagram with their own class diagram!*
+![](file:///C:/Users/rusik/Documents/VPProjects/App05%20Classes.jpg)
 Class Diagram below:
 
 ![UML: Class Diagram] file:///C:/Users/rusik/Documents/VPProjects/App05%20Classes.jpg
@@ -58,7 +59,7 @@ Class Diagram below:
 | 03 | Add Product | id = 43,<br/> Name = "Iphone 6s" | Product added | Product added |Added 1 stock of product |
 | 04 | Add Product | id = 121,<br/> Name = "Iphone 5" | Product added | Product added  |Added 1 stock of product |
 | 05 | Add Product | id = 37,<br/> Name = "Blackberry" | Product added | Product added | Added 1 stock of product|
-| 06 | Add Product<br/>(duplicate ID) | id = 32,<br/> name = "New Product" | Error Message | Error message not found |  |
+| 06 | Add Product<br/>(duplicate ID) | id = 32,<br/> name = "New Product" | Error Message | Error message not found | Error message not found |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
@@ -75,16 +76,17 @@ Class Diagram below:
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
+ file:///C:/Users/rusik/Documents/Repositories/BlueJ-PartA/app05-stock/Testing%201-7.txt
+
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+* The application would need web pages 
+* Software form a of payment for customers to purchase products.
+* Software for customers to be able to give feedback on their purchase.
+* Search box
+* Delivery software that enables products to be delivered to the customer
 
 
 
